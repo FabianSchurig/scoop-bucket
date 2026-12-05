@@ -1,19 +1,19 @@
 {
-    "version": "0.22.1",
+    "version": "0.23.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-mcp_0.22.1_windows_amd64.zip",
+            "url": "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.0/bb-mcp_0.23.0_windows_amd64.zip",
             "bin": [
                 "bb-mcp.exe"
             ],
-            "hash": "971f9c14b229445904242a5851154ba484c2cfb483b94e21618389306dd3e9f0"
+            "hash": "adfb256b7d75f0ba3980c2409cef1b4939ec17d0f0e5fd1ffb2b90d80a77e978"
         },
         "arm64": {
-            "url": "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.22.1/bb-mcp_0.22.1_windows_arm64.zip",
+            "url": "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.0/bb-mcp_0.23.0_windows_arm64.zip",
             "bin": [
                 "bb-mcp.exe"
             ],
-            "hash": "ea7940e0a155653d42de7f1caebff6d0b20e87ff714bdc318c816a4048138fe6"
+            "hash": "5164b30d91ef3f2bf618b0bbbc43869b6ef2d801953c2f7ac694cde005be372f"
         }
     },
     "homepage": "https://github.com/FabianSchurig/bitbucket-cli",

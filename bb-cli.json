@@ -1,19 +1,19 @@
 {
-    "version": "0.23.0",
+    "version": "0.23.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.0/bb-cli_0.23.0_windows_amd64.zip",
+            "url": "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.1/bb-cli_0.23.1_windows_amd64.zip",
             "bin": [
                 "bb-cli.exe"
             ],
-            "hash": "199cf2f50431d23d6fae657f2d73840be7b1e11067d39f78bc16b05c9766e584"
+            "hash": "f6b02b795d5d22555c0a610c206bdbba5bcfcc2a5053e8f8ed26171f81545bde"
         },
         "arm64": {
-            "url": "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.0/bb-cli_0.23.0_windows_arm64.zip",
+            "url": "https://github.com/FabianSchurig/bitbucket-cli/releases/download/v0.23.1/bb-cli_0.23.1_windows_arm64.zip",
             "bin": [
                 "bb-cli.exe"
             ],
-            "hash": "e29de1bc91d5d82e638e47b8793c3acee201df3319d17355619aea9a38301196"
+            "hash": "365efa7b3e7f815ae2b0750ce35c0323bb600a5ad1753712681411082661a269"
         }
     },
     "homepage": "https://github.com/FabianSchurig/bitbucket-cli",
